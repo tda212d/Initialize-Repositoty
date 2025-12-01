@@ -1,0 +1,5 @@
+C:\Program Files\Java\jdk-11;11;0;20;64;true;1701448377305;x86_64
+C:\Program Files\Java\jre-1.8;1;8;0;64;false;1696382570000;x86_64
+C:\Program Files (x86)\Java\jre-1.8;1;8;0;32;false;1696382888000;x86
+C:\Program Files\Java\jdk-21;21;0;1;64;true;1701945196535;x86_64
+C:\Program Files\Java\jdk-10.0.2;10;0;2;64;true;1689049200970;x86_64
